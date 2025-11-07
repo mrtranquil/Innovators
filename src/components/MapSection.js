@@ -52,7 +52,7 @@ const MapSection = () => {
   
 
   const { isLoaded } = useLoadScript({
-    googleMapsApiKey: "AIzaSyBqeTha8kADlRMLaMX9dBdL3rHLrJCyHF4",
+    googleMapsApiKey: "your google api key",
   });
 
   if (!isLoaded) return <div>Loading...</div>;
